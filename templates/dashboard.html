@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+  <script defer src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <div class="panel-header">
+        <img src="{{ url_for('static', filename='vit_logo.png') }}" alt="VIT Logo" class="logo">
+        <h2>🔒 Welcome to Admin Panel</h2>
+        <label class="switch">
+          <input type="checkbox" id="mode-toggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="student-id" placeholder="Enter Student ID (e.g. 24BYB101)">
+        <button id="search-button">Search</button>
+      </div>
+
+      <div class="info-buttons">
+        <button class="info-btn" data-type="name">Name</button>
+        <button class="info-btn" data-type="dob">DOB</button>
+        <button class="info-btn" data-type="email">Email</button>
+        <button class="info-btn" data-type="phone">Phone</button>
+        <button class="info-btn" data-type="city">City</button>
+        <button class="info-btn" data-type="fee">Fee Category</button>
+      </div>
+
+      <div id="result" class="result-box">Student data will appear here.</div>
+    </div>
+  </div>
+</body>
+</html>
